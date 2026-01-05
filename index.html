@@ -3,33 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Automation Engineer Portfolio</title>
+  <title>Venkata Revanth Kumar - AI/ML Engineer & Founder</title>
   <style>
     :root {
       --navy: #050816;
       --gold: #f5d067;
       --muted: #a6accd;
       --white: #f9fafb;
-      --transition-med: 260ms cubic-bezier(0.22, 0.61, 0.36, 1);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at 0% -20%, #1f2937 0, var(--navy) 38%) fixed;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 0% -20%, #1f2937 0, #050816 38%) fixed;
       color: var(--white);
       scroll-behavior: smooth;
     }
-    .page { max-width: 1120px; margin: 0 auto; padding: 40px 20px; }
-    h1 { font-size: 2.5em; margin: 20px 0; }
-    .btn { padding: 12px 24px; background: linear-gradient(120deg, #facc15, #f97316); border: none; border-radius: 999px; color: #111827; font-weight: 600; cursor: pointer; }
-    .btn:hover { transform: translateY(-2px); }
+    .page { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; }
+    .logo { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; }
+    .toggle { width: 50px; height: 28px; background: rgba(255,255,255,0.1); border: none; border-radius: 999px; cursor: pointer; }
+    h1 { font-size: 3.5em; line-height: 1.1; margin-bottom: 20px; background: linear-gradient(120deg, #facc15, #f97316); -webkit-background-clip: text; color: transparent; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 80px; }
+    .hero-text p { font-size: 1.1em; color: var(--muted); margin-bottom: 15px; line-height: 1.6; }
+    .hero-text strong { color: var(--gold); }
+    .cta { display: inline-block; padding: 14px 30px; background: linear-gradient(120deg, #facc15, #f97316); color: #111; font-weight: 600; border-radius: 999px; text-decoration: none; margin-top: 20px; transition: transform 0.2s; }
+    .cta:hover { transform: translateY(-2px); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 80px; }
+    .stat { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); }
+    .stat-num { font-size: 2.5em; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+    .stat-label { color: var(--muted); font-size: 0.9em; }
+    .section { margin-bottom: 80px; }
+    .section-title { font-size: 2em; margin-bottom: 40px; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); }
+    .exp-grid { display: grid; gap: 40px; }
+    .exp-card { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 15px; border-left: 4px solid var(--gold); }
+    .exp-title { font-size: 1.3em; font-weight: 600; margin-bottom: 5px; }
+    .exp-meta { color: var(--muted); font-size: 0.9em; margin-bottom: 15px; }
+    .exp-desc { color: var(--muted); line-height: 1.6; margin-bottom: 15px; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .skill-tag { background: linear-gradient(135deg, rgba(250,204,21,0.2), rgba(249,115,22,0.2)); padding: 12px 20px; border-radius: 999px; border: 1px solid rgba(250,204,21,0.5); color: var(--gold); font-size: 0.9em; text-align: center; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .project-card { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); }
+    .project-title { font-size: 1.2em; margin-bottom: 10px; color: var(--gold); font-weight: 600; }
+    .testimonial { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 15px; margin-bottom: 20px; border-left: 4px solid var(--gold); }
+    .testimonial-text { font-style: italic; margin-bottom: 15px; }
+    .testimonial-author { font-weight: 600; color: var(--gold); }
+    @media (max-width: 768px) { h1 { font-size: 2em; } .hero { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <div class="page">
-    <h1>Automation Engineer Portfolio</h1>
-    <p style="font-size: 1.1em; color: var(--muted); margin: 20px 0;">Modern, minimal portfolio for automation professionals.</p>
-    <button class="btn">Get Started</button>
+    <div class="topbar">
+      <div class="logo">VENKATA REVANTH</div>
+      <button class="toggle"></button>
+    </div>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>AI/ML Engineer & Founder</h1>
+        <p>CTO at <strong>ZL sAI</strong> - Building transformative AI solutions</p>
+        <p>Specializing in <strong>LLMs, RAG, RPA, and automation</strong> with hands-on experience across GE, Genpact, and startup ecosystems.</p>
+        <p>1000+ followers | 500+ connections | Top 100 India Innovations 2022</p>
+        <a href="#contact" class="cta">Connect & Collaborate</a>
+      </div>
+      <div>
+        <img src="https://via.placeholder.com/300" alt="Profile" style="width: 100%; border-radius: 20px; aspect-ratio: 1;">
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">Professional Experiences</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Projects Shipped & Awards</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2022</div>
+        <div class="stat-label">Recognition (Top 100 Innovations)</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Professional Journey</h2>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-title">CTO | ZL sAI</div>
+          <div class="exp-meta">Dec 2024 - Present | Hybrid</div>
+          <div class="exp-desc">Leading AI innovation as CTO of ZL sAI (Social Audio Intelligence). Managing LLM applications, RAG systems, and strategic product direction.</div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-title">ML Engineer | Genpact</div>
+          <div class="exp-meta">Jul 2024 - Nov 2024 | Bengaluru</div>
+          <div class="exp-desc">Developed ML solutions driving automation and efficiency improvements. 5 months of intensive ML engineering experience.</div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-title">RPA & ML Engineer | GE Vernova</div>
+          <div class="exp-meta">Jul 2023 - Jul 2024 | Bengaluru</div>
+          <div class="exp-desc">Built RPA pipelines and ML automation solutions. Mentored in enterprise automation patterns and cloud services.</div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-title">Flutter Developer | MUKHAM</div>
+          <div class="exp-meta">Nov 2022 - Aug 2023 | Vijayawada</div>
+          <div class="exp-desc">Developed cross-platform mobile apps. Contributed to MUKHAM app (Top 100 India Innovations 2022). Part-time role while pursuing full-time studies.</div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-title">RPA & ML Developer | GE Power</div>
+          <div class="exp-meta">Jan 2023 - Jun 2023 | Bangalore</div>
+          <div class="exp-desc">6-month internship with hands-on UiPath, Python, AWS/Azure experience. Developed automation solutions and enhanced communication skills through team collaboration.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Core Expertise</h2>
+      <div class="skills">
+        <div class="skill-tag">LLMs & GenAI</div>
+        <div class="skill-tag">RAG Architecture</div>
+        <div class="skill-tag">RPA (UiPath)</div>
+        <div class="skill-tag">Python</div>
+        <div class="skill-tag">ML Engineering</div>
+        <div class="skill-tag">LangChain</div>
+        <div class="skill-tag">Automation Anywhere</div>
+        <div class="skill-tag">Flutter Development</div>
+        <div class="skill-tag">AWS & Azure</div>
+        <div class="skill-tag">Data Science</div>
+        <div class="skill-tag">Vertex AI</div>
+        <div class="skill-tag">Java</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <div class="project-title">TensorZero</div>
+          <div class="exp-meta">Oct 2024 - Present</div>
+          <p>Open-source project for continuous LLM optimization. Transforms production data into smarter, faster, cost-effective models with integrated feedback loops.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-title">Drama Geni</div>
+          <div class="exp-meta">Aug 2023 - Apr 2024</div>
+          <p>AI-driven scene visualization platform using stable diffusion + LLMs. Transforms written scripts into fully realized scenes, revolutionizing content creation.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-title">MUKHAM App</div>
+          <div class="exp-meta">2022</div>
+          <p>Award-winning Flutter application. Listed in Top 100 India Innovations 2022. Winner of 1st runner-up in APIS Fintech Innovation (Dec 2022).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Recognition & Awards</h2>
+      <div class="testimonial">
+        <div class="testimonial-text">"Listed in Top 100 India Innovations 2022 for MUKHAM App"</div>
+        <div class="testimonial-author">Indian Innovators Association</div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">"1st Runner-up in APIS Fintech Innovation Competition"</div>
+        <div class="testimonial-author">Andhra Pradesh Innovation Society | Rs. 3 lakhs prize (Dec 2022)</div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">"2nd Runner-up in Annual Business Plan Competition"</div>
+        <div class="testimonial-author">VIT-AP School of Business | Apr 2023</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="exp-card">
+        <div class="exp-title">Bachelor of Engineering (Computer Science)</div>
+        <div class="exp-meta">Vellore Institute of Technology (VIT-AP) | 2019-2023</div>
+        <div class="exp-desc">Activities: Badminton, Cricket. Strong foundation in CS fundamentals with entrepreneurial mindset.</div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <div style="background: rgba(255,255,255,0.05); padding: 40px; border-radius: 15px; text-align: center;">
+        <p style="font-size: 1.1em; margin-bottom: 20px; color: var(--muted);">Let's explore AI/ML automation opportunities together</p>
+        <p style="margin-bottom: 10px;"><strong>Email:</strong> revanth@zlsai.com</p>
+        <p style="margin-bottom: 10px;"><strong>LinkedIn:</strong> linkedin.com/in/sunkurevanthkumar</p>
+        <p><strong>Location:</strong> Bengaluru, India | Open to Hybrid & Remote</p>
+      </div>
+    </section>
   </div>
 </body>
 </html>
